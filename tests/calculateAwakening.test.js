@@ -77,3 +77,19 @@ test("Reject non-integer star levels", () => {
     /Invalid awakening range/
   );
 });
+
+test("Wizard: awakening from 1 to 5 stars", () => {
+  assert.deepEqual(calculateAwakening("wizard", 1, 5), {
+    force: 385,
+    wisdom: 385,
+    harmony: 385,
+  });
+});
+
+test("Priest: awakening from 1 to 5 stars", () => {
+  assert.deepEqual(calculateAwakening("priest", 1, 5), {
+    justice: 385,
+    patience: 385,
+    harmony: 385,
+  });
+});

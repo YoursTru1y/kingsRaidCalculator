@@ -4,4 +4,6 @@ export const HERO_CLASSES = {
   assassin: ["wisdom", "patience", "fortune"],
   archer: ["force", "strategy", "harmony"],
   mechanic: ["wisdom", "strategy", "fortune"],
+  wizard: ["force", "wisdom", "harmony"],
+  priest: ["justice", "patience", "harmony"],
 };
